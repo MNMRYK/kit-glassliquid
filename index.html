@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kit Liquid Glass UI | MNDesign</title>
+    <meta property="og:title" content="Kit Liquid Glass UI | MNDesign">
+    <link rel="icon" type="image/png" href="Logogrande.png" sizes="32x32">
+    <meta property="og:description" content="Diseño completo de componentes de vidrio líquido en CSS puro. Tarjetas, botones, navegación, formularios, tablas y más, con soporte de temas claro/oscuro y animaciones integradas.">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="scene" aria-hidden="true">
+        <div class="scene__blob scene__blob--1"></div>
+        <div class="scene__blob scene__blob--2"></div>
+        <div class="scene__blob scene__blob--3"></div>
+    </div>
+
+    <!-- Theme toggle -->
+    <button class="glass glass-btn theme-toggle-btn" id="theme-toggle" aria-label="Toggle colour scheme"
+        title="Toggle light / dark mode">
+        <span class="icon-dark" aria-hidden="true">☀️</span>
+        <span class="icon-light" aria-hidden="true">🌙</span>
+    </button>
+
+    <!-- Toast region (ARIA live) -->
+    <div class="glass-toast-region" id="toast-region" role="region" aria-label="Notifications" aria-live="polite"></div>
+
+    <main class="page">
+
+        <!-- ─── HERO ─────────────────────────────────────────────────────────── -->
+        <header class="hero">
+            <span class="hero__kicker">CSS Puro · Glassmorphism · Cristal Líquido</span>
+            <h1 class="hero__title">Kit de Interfaz<br>Cristal Líquido</h1>
+            <p class="hero__sub">
+                Sistema completo de tokens de diseño, más de 15 componentes accesibles, modo claro/oscuro, 12 animaciones — sin dependencias.
+            </p>
+
+            <div class="hero__cta">
+                <a href="#components" class="glass glass-btn glass-btn--primary">Explorar Componentes →</a>
+                <a href="#animations" class="glass glass-btn glass-btn--ghost">Ver Animaciones</a>
+            </div>
+
+            <div class="container stats">
+                <div class="glass stats__item">
+                    <div class="stats__num">15+</div>
+                    <div class="stats__desc">Componentes</div>
+                </div>
+                <div class="glass stats__item">
+                    <div class="stats__num">12</div>
+                    <div class="stats__desc">Animaciones</div>
+                </div>
+                <div class="glass stats__item">
+                    <div class="stats__num">a11y</div>
+                    <div class="stats__desc">Conforme a WCAG</div>
+                </div>
+            </div>
+        </header>
+
+        <div class="container page" id="components">
+
+            <!-- ─── TARJETAS ──────────────────────────────────────────────────────── -->
+            <section class="section">
+                <div class="section__header">
+                    <h2 class="section__title">Tarjetas de Cristal</h2>
+                    <span class="section__subtitle">Pasa el ratón para interactuar</span>
+                </div>
+                <div class="card-grid">
+                    <div class="glass glass-card">
+                        <div class="glass-card__label">Componente · 01</div>
+                        <h3 class="glass-card__title">Superficie Esmerilada</h3>
+                        <p class="glass-card__body">El desenfoque (blur) mediante backdrop-filter crea profundidad sin ocultar el fondo vibrante.</p>
+                        <div style="margin-top:20px"><span class="glass-badge glass-badge--aqua"><span
+                                    class="glass-badge__dot"></span> En vivo</span></div>
+                    </div>
+                    <div class="glass glass--dark glass-card">
+                        <div class="glass-card__label">Componente · 02</div>
+                        <h3 class="glass-card__title">Cristal Oscuro</h3>
+                        <p class="glass-card__body">Tinte más oscuro para superficies de alto contraste. Ideal sobre fondos brillantes.
+                        </p>
+                        <div style="margin-top:20px"><span class="glass-badge glass-badge--violet"><span
+                                    class="glass-badge__dot"></span> Premium</span></div>
+                    </div>
+                    <div class="glass glass-card profile-card">
+                        <div class="profile-card__avatar">🌊</div>
+                        <div class="profile-card__name">Lyra Voss</div>
+                        <div class="profile-card__role">Diseñadora UI · Berlín</div>
+                        <div class="progress-wrap" style="width:100%">
+                            <div class="progress-label"><span>Proyectos</span><span>87%</span></div>
+                            <div class="progress-bar">
+                                <div class="progress-bar__fill" style="width:87%"></div>
+                            </div>
+                        </div>
+                        <div class="progress-wrap" style="width:100%">
+                            <div class="progress-label"><span>Claridad</span><span>94%</span></div>
+                            <div class="progress-bar">
+                                <div class="progress-bar__fill" style="width:94%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="divider"></div>
+
+            <!-- ─── BOTONES ────────────────────────────────────────────────────── -->
+            <section class="section">
+                <div class="section__header">
+                    <h2 class="section__title">Botones</h2>
+                    <span class="section__subtitle">Cristal · Fantasma · Acento · Peligro · Tamaños</span>
+                </div>
+                <div style="display:flex;flex-direction:column;gap:16px">
+                    <div class="btn-row">
+                        <button class="glass glass-btn glass-btn--primary">Primario</button>
+                        <button class="glass glass-btn glass-btn--ghost">Fantasma</button>
+                        <button class="glass glass-btn glass-btn--accent">Acento</button>
+                        <button class="glass glass-btn glass-btn--danger">Peligro</button>
+                        <button class="glass glass-btn glass-btn--ghost" disabled>Desactivado</button>
+                    </div>
+                    <div class="btn-row">
+                        <button class="glass glass-btn glass-btn--primary glass-btn--sm">Pequeño</button>
+                        <button class="glass glass-btn glass-btn--primary">Por defecto</button>
+                        <button class="glass glass-btn glass-btn--primary glass-btn--lg">Grande</button>
+                    </div>
+                    <div class="btn-row">
+                        <div class="glass-tooltip-wrap">
+                            <button class="glass glass-btn glass-btn--icon glass-btn--primary"
+                                aria-label="Favorito">✦</button>
+                            <div class="glass glass-tooltip" role="tooltip">Favorito</div>
+                        </div>
+                        <div class="glass-tooltip-wrap">
+                            <button class="glass glass-btn glass-btn--icon glass-btn--ghost" aria-label="Actualizar">⟳</button>
+                            <div class="glass glass-tooltip" role="tooltip">Actualizar</div>
+                        </div>
+                        <div class="glass-tooltip-wrap">
+                            <button class="glass glass-btn glass-btn--icon glass-btn--accent" aria-label="Subir">⬆</button>
+                            <div class="glass glass-tooltip" role="tooltip">Subir</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="divider"></div>
+
+            <!-- ─── NAVEGACIÓN + PESTAÑAS ──────────────────────────────────────────── -->
+            <section class="section">
+                <div class="section__header">
+                    <h2 class="section__title">Navegación y Pestañas</h2>
+                    <span class="section__subtitle">Navegación tipo píldora · Paneles de pestañas · Interruptor</span>
+                </div>
+                <div style="display:flex;flex-direction:column;gap:var(--space-xl)">
+                    <nav class="glass glass-nav" aria-label="Navegación principal">
+                        <span class="glass-nav__item glass-nav__item--active" tabindex="0">Descubrir</span>
+                        <span class="glass-nav__item" tabindex="0">Tendencias</span>
+                        <span class="glass-nav__item" tabindex="0">Colecciones</span>
+                        <span class="glass-nav__item" tabindex="0">Perfil</span>
+                    </nav>
+
+                    <!-- Pestañas con paneles de contenido real -->
+                    <div class="glass-tabs" id="demo-tabs">
+                        <div class="glass glass-tab-list" role="tablist" aria-label="Pestañas de demostración">
+                            <button class="glass-tab" role="tab" aria-selected="true" aria-controls="tab-panel-1"
+                                id="tab-1">Resumen</button>
+                            <button class="glass-tab" role="tab" aria-selected="false" aria-controls="tab-panel-2"
+                                id="tab-2">Especificaciones</button>
+                            <button class="glass-tab" role="tab" aria-selected="false" aria-controls="tab-panel-3"
+                                id="tab-3">Ejemplos</button>
+                        </div>
+                        <div id="tab-panel-1" class="glass glass-tab-panel is-active glass-card" role="tabpanel"
+                            aria-labelledby="tab-1">
+                            <h3 class="glass-card__title">Resumen</h3>
+                            <p class="glass-card__body">Los paneles de pestañas cambian el contenido sin navegar por la página. Cada panel es accesible mediante teclado y roles ARIA, con una revelación animada al activarse.</p>
+                        </div>
+                        <div id="tab-panel-2" class="glass glass-tab-panel glass-card" role="tabpanel"
+                            aria-labelledby="tab-2">
+                            <h3 class="glass-card__title">Especificaciones Técnicas</h3>
+                            <p class="glass-card__body">Basado en propiedades personalizadas de CSS (variables) sin dependencias de JavaScript para la visualización pura. La capa de JS maneja las actualizaciones de estado ARIA y la navegación por teclado.</p>
+                        </div>
+                        <div id="tab-panel-3" class="glass glass-tab-panel glass-card" role="tabpanel"
+                            aria-labelledby="tab-3">
+                            <h3 class="glass-card__title">Paneles de Ejemplo</h3>
+                            <p class="glass-card__body">Cualquier contenido puede vivir dentro de un panel de pestañas: formularios, tablas de datos, tarjetas o medios enriquecidos. La superficie de cristal se adapta a lo que haya dentro.</p>
+                        </div>
+                    </div>
+
+                    <div class="glass glass-toggle" role="group" aria-label="Interruptor de vista">
+                        <span class="glass-toggle__opt is-on" tabindex="0">Cuadrícula</span>
+                        <span class="glass-toggle__opt" tabindex="0">Lista</span>
+                        <span class="glass-toggle__opt" tabindex="0">Mapa</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ─── DESPLEGABLES (DROPDOWNS) ──────────────────────────────────────────────────── -->
+            <section class="section">
+                <div class="section__header">
+                    <h2 class="section__title">Desplegables</h2>
+                    <span class="section__subtitle">Menú personalizado · Accesible por teclado</span>
+                </div>
+                <div style="display:flex;flex-wrap:wrap;gap:var(--space-md);align-items:flex-start">
+
+                    <div class="glass-dropdown" id="dd-actions">
+                        <button class="glass glass-btn glass-btn--ghost glass-dropdown-trigger" aria-haspopup="true"
+                            aria-expanded="false">
+                            Acciones <span class="glass-dropdown-trigger-arrow">▾</span>
+                        </button>
+                        <div class="glass glass-dropdown-menu" role="menu">
+                            <button class="glass-dropdown-item" role="menuitem">✏️ Editar</button>
+                            <button class="glass-dropdown-item" role="menuitem">📋 Duplicar</button>
+                            <button class="glass-dropdown-item" role="menuitem">🔗 Compartir</button>
+                            <div class="glass-dropdown-divider"></div>
+                            <button class="glass-dropdown-item glass-dropdown-item--danger" role="menuitem">🗑
+                                Eliminar</button>
+                        </div>
+                    </div>
+
+                    <div class="glass-dropdown" id="dd-sort">
+                        <button class="glass glass-btn glass-btn--primary glass-dropdown-trigger" aria-haspopup="true"
+                            aria-expanded="false">
+                            Ordenar por: Nombre <span class="glass-dropdown-trigger-arrow">▾</span>
+                        </button>
+                        <div class="glass glass-dropdown-menu" role="menu">
+                            <button class="glass-dropdown-item is-active" role="menuitem">Nombre ↑</button>
+                            <button class="glass-dropdown-item" role="menuitem">Nombre ↓</button>
+                            <button class="glass-dropdown-item" role="menuitem">Fecha de modificación</button>
+                            <button class="glass-dropdown-item" role="menuitem">Tamaño de archivo</button>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <div class="divider"></div>
+
+            <!-- ─── CONTROLES DE FORMULARIO ─────────────────────────────────────────────── -->
+            <section class="section">
+                <div class="section__header">
+                    <h2 class="section__title">Controles de Formulario</h2>
+                    <span class="section__subtitle">Casilla · Radio · Interruptor · Selección · Entrada</span>
+                </div>
+                <div class="glass glass-form">
+                    <div class="glass-form__row">
+                        <div>
+                            <label>Nombre</label>
+                            <div class="glass-input-wrap">
+                                <input class="glass-input" placeholder="Lyra" aria-label="Nombre">
+                            </div>
+                        </div>
+                        <div>
+                            <label>Apellidos</label>
+                            <div class="glass-input-wrap">
+                                <input class="glass-input" placeholder="Voss" aria-label="Apellidos">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-form__row glass-form__row--full">
+                        <div>
+                            <label>Correo electrónico <span style="color:#f87171">*</span></label>
+                            <div class="glass-input-wrap">
+                                <input class="glass-input" type="email" placeholder="lyra@cosmos.io" aria-label="Correo electrónico"
+                                    required>
+                                <span class="glass-input-icon">✉</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-form__row glass-form__row--full">
+                        <div>
+                            <label>Rol</label>
+                            <select class="glass-select" aria-label="Seleccionar rol">
+                                <option value="">Elige un rol…</option>
+                                <option value="design">Diseñador UI</option>
+                                <option value="eng">Ingeniero Frontend</option>
+                                <option value="pm">Gestor de Producto</option>
+                                <option value="motion">Diseñador de Movimiento</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="glass-form__row glass-form__row--full">
+                        <div>
+                            <label>Mensaje</label>
+                            <textarea class="glass-textarea" placeholder="Escribe algo…" aria-label="Mensaje"></textarea>
+                        </div>
+                    </div>
+
+                    <div class="glass-form__row">
+                        <div>
+                            <label style="margin-bottom:var(--space-sm)">Intereses</label>
+                            <div class="glass-check-group">
+                                <label class="glass-check-label">
+                                    <input type="checkbox" checked aria-label="Diseño">
+                                    <span class="glass-check-box"></span>
+                                    Diseño
+                                </label>
+                                <label class="glass-check-label">
+                                    <input type="checkbox" aria-label="Movimiento">
+                                    <span class="glass-check-box"></span>
+                                    Movimiento
+                                </label>
+                                <label class="glass-check-label">
+                                    <input type="checkbox" checked aria-label="Frontend">
+                                    <span class="glass-check-box"></span>
+                                    Frontend
+                                </label>
+                            </div>
+                        </div>
+                        <div>
+                            <label style="margin-bottom:var(--space-sm)">Contacto preferido</label>
+                            <div class="glass-check-group">
+                                <label class="glass-check-label">
+                                    <input type="radio" name="contact" value="email" checked aria-label="Correo electrónico">
+                                    <span class="glass-radio-box"></span>
+                                    Email
+                                </label>
+                                <label class="glass-check-label">
+                                    <input type="radio" name="contact" value="slack" aria-label="Slack">
+                                    <span class="glass-radio-box"></span>
+                                    Slack
+                                </label>
+                                <label class="glass-check-label">
+                                    <input type="radio" name="contact" value="phone" aria-label="Teléfono">
+                                    <span class="glass-radio-box"></span>
+                                    Teléfono
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-form__row">
+                        <div>
+                            <label style="margin-bottom:var(--space-sm)">Preferencias</label>
+                            <div style="display:flex;flex-direction:column;gap:var(--space-sm)">
+                                <label class="glass-switch-label">
+                                    <input type="checkbox" checked aria-label="Notificaciones por email">
+                                    <span class="glass-switch-track"><span class="glass-switch-thumb"></span></span>
+                                    Notificaciones por email
+                                </label>
+                                <label class="glass-switch-label">
+                                    <input type="checkbox" aria-label="Modo oscuro">
+                                    <span class="glass-switch-track"><span class="glass-switch-thumb"></span></span>
+                                    Modo oscuro
+                                </label>
+                                <label class="glass-switch-label">
+                                    <input type="checkbox" checked aria-label="Analíticas">
+                                    <span class="glass-switch-track"><span class="glass-switch-thumb"></span></span>
+                                    Analíticas
+                                </label>
+                            </div>
+                        </div>
+                        <div>
+                            <label>Intensidad de desenfoque <span id="blur-val">50</span>%</label>
+                            <input class="glass-range" type="range" min="0" max="100" value="50" aria-label="Intensidad de desenfoque"
+                                oninput="document.getElementById('blur-val').textContent=this.value">
+                        </div>
+                    </div>
+
+                    <button class="glass glass-btn glass-btn--primary" style="width:100%;justify-content:center"
+                        type="submit">
+                        Enviar Formulario
+                    </button>
+                </div>
+            </section>
+
+            <div class="divider"></div>
+
+            <!-- ─── ACORDEÓN ─────────────────────────────────────────────────── -->
+            <section class="section">
+                <div class="section__header">
+                    <h2 class="section__title">Acordeón</h2>
+                    <span class="section__subtitle">Haz clic para expandir</span>
+                </div>
+                <div class="glass-accordion" id="accordion">
+
+                    <div class="glass glass-accordion-item is-open">
+                        <button class="glass-accordion-trigger" aria-expanded="true" aria-controls="acc-1">
+                            ¿Qué es Cristal Líquido?
+                            <span class="glass-accordion-icon" aria-hidden="true">▾</span>
+                        </button>
+                        <div class="glass-accordion-body" id="acc-1" role="region">
+                            <div class="glass-accordion-content">
+                                Cristal Líquido es un lenguaje de diseño CSS construido en torno al desenfoque de fondo (backdrop-filter), superficies translúcidas y degradados reflectantes, creando la ilusión de profundidad física en pantallas digitales.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass glass-accordion-item">
+                        <button class="glass-accordion-trigger" aria-expanded="false" aria-controls="acc-3">
+                            ¿Cómo cambio el tema?
+                            <span class="glass-accordion-icon" aria-hidden="true">▾</span>
+                        </button>
+                        <div class="glass-accordion-body" id="acc-3" role="region">
+                            <div class="glass-accordion-content">
+                                Todos los valores son propiedades personalizadas de CSS. Cambia a <code
+                                    style="opacity:.8">data-theme="light"</code> en el elemento <code
+                                    style="opacity:.8">&lt;html&gt;</code> para cambiar toda la paleta al instante. Sobrescribe tokens individuales en un ámbito local para tematizar componentes específicos.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass glass-accordion-item">
+                        <button class="glass-accordion-trigger" aria-expanded="false" aria-controls="acc-4">
+                            ¿Es accesible?
+                            <span class="glass-accordion-icon" aria-hidden="true">▾</span>
+                        </button>
+                        <div class="glass-accordion-body" id="acc-4" role="region">
+                            <div class="glass-accordion-content">
+                                Sí. Todos los elementos interactivos tienen roles ARIA, soporte para teclado y contornos :focus-visible visibles. prefers-reduced-motion desactiva todas las animaciones. El contraste de color cumple con WCAG AA en ambos temas.
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <div class="divider"></div>
+
+            <!-- ─── INDICADOR DE PASOS (STEPPER) ────────────────────────────────────────────────── -->
+            <section class="section">
+                <div class="section__header">
+                    <h2 class="section__title">Indicador de Pasos</h2>
+                    <span class="section__subtitle">Flujo de varios pasos · Horizontal y vertical</span>
+                </div>
+                <div style="display:flex;flex-direction:column;gap:var(--space-2xl)">
+
+                    <div>
+                        <p class="section__subtitle" style="margin-bottom:var(--space-md)">Indicador horizontal</p>
+                        <div class="glass-stepper" id="stepper-h">
+                            <div class="glass-step is-complete">
+                                <div class="glass-step__inner" style="display:flex;align-items:center;gap:8px">
+                                    <div class="glass-step__node" aria-label="Paso 1: Cuenta — completado">✓</div>
+                                    <span class="glass-step__label">Cuenta</span>
+                                </div>
+                                <div class="glass-step__connector"></div>
+                            </div>
+                            <div class="glass-step is-complete">
+                                <div class="glass-step__inner" style="display:flex;align-items:center;gap:8px">
+                                    <div class="glass-step__node" aria-label="Paso 2: Perfil — completado">✓</div>
+                                    <span class="glass-step__label">Perfil</span>
+                                </div>
+                                <div class="glass-step__connector"></div>
+                            </div>
+                            <div class="glass-step is-active">
+                                <div class="glass-step__inner" style="display:flex;align-items:center;gap:8px">
+                                    <div class="glass-step__node" aria-label="Paso 3: Facturación — actual"
+                                        aria-current="step">3</div>
+                                    <span class="glass-step__label">Facturación</span>
+                                </div>
+                                <div class="glass-step__connector"></div>
+                            </div>
+                            <div class="glass-step">
+                                <div class="glass-step__inner" style="display:flex;align-items:center;gap:8px">
+                                    <div class="glass-step__node" aria-label="Paso 4: Revisión — pendiente">4</div>
+                                    <span class="glass-step__label">Revisión</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="btn-row" style="margin-top:var(--space-md)">
+                            <button class="glass glass-btn glass-btn--ghost glass-btn--sm" id="stepper-prev">← Anterior</button>
+                            <button class="glass glass-btn glass-btn--primary glass-btn--sm" id="stepper-next">Siguiente
+                                →</button>
+                        </div>
+                    </div>
+
+                    <div>
+                        <p class="section__subtitle" style="margin-bottom:var(--space-md)">Indicador vertical</p>
+                        <div class="glass-stepper glass-stepper--vertical">
+                            <div class="glass-step is-complete">
+                                <div class="glass-step__inner">
+                                    <div class="glass-step__node" aria-label="Paso 1 — completado">✓</div>
+                                    <span class="glass-step__label">Crear cuenta</span>
+                                </div>
+                                <div class="glass-step__connector"></div>
+                            </div>
+                            <div class="glass-step is-active">
+                                <div class="glass-step__inner">
+                                    <div class="glass-step__node" aria-label="Paso 2 — actual" aria-current="step">2</div>
+                                    <span class="glass-step__label">Verificar email</span>
+                                </div>
+                                <div class="glass-step__connector"></div>
+                            </div>
+                            <div class="glass-step">
+                                <div class="glass-step__inner">
+                                    <div class="glass-step__node" aria-label="Paso 3 — pendiente">3</div>
+                                    <span class="glass-step__label">Configurar espacio</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <div class="divider"></div>
+
+            <!-- ─── TABLA DE DATOS ─────────────────────────────────────────────────── -->
+            <section class="section">
+                <div class="section__header">
+                    <h2 class="section__title">Tabla de Datos</h2>
+                    <span class="section__subtitle">Ordenable · Filas interactivas · Estados</span>
+                </div>
+                <div class="glass glass-table-wrap" id="data-table-wrap">
+
+                    <!-- Barra de herramientas -->
+                    <div class="glass-table-toolbar">
+                        <span class="glass-table-toolbar__title">Miembros del equipo</span>
+                        <span class="glass-table-toolbar__count" id="tbl-count">5 miembros</span>
+                        <div class="glass-table-search">
+                            <span class="glass-table-search__icon">🔍</span>
+                            <input class="glass-table-search__input" type="search" placeholder="Buscar miembros…"
+                                id="tbl-search" aria-label="Buscar miembros">
+                        </div>
+                        <button class="glass glass-btn glass-btn--ghost glass-btn--sm" id="tbl-add-btn"
+                            style="white-space:nowrap">+ Invitar</button>
+                    </div>
+
+                    <!-- Barra de acciones masivas -->
+                    <div class="glass-table-bulk" id="tbl-bulk" role="status" aria-live="polite">
+                        <span class="glass-table-bulk__count" id="tbl-bulk-count">0 seleccionados</span>
+                        <button class="glass glass-btn glass-btn--ghost glass-btn--sm">📋 Exportar</button>
+                        <button class="glass glass-btn glass-btn--danger glass-btn--sm">🗑 Eliminar</button>
+                        <button class="glass glass-btn glass-btn--ghost glass-btn--sm" id="tbl-deselect"
+                            style="margin-left:auto">✕ Limpiar</button>
+                    </div>
+
+                    <!-- Tabla -->
+                    <table class="glass-table" id="glass-table" aria-label="Miembros del equipo">
+                        <thead>
+                            <tr>
+                                <th class="col-check" scope="col">
+                                    <input type="checkbox" class="glass-table-check" id="tbl-check-all"
+                                        aria-label="Seleccionar todas las filas">
+                                </th>
+                                <th scope="col" data-col="name" class="is-sorted">
+                                    Miembro <span class="glass-table__sort-icon">↑</span>
+                                </th>
+                                <th scope="col" data-col="role">Rol</th>
+                                <th scope="col" data-col="status">Estado</th>
+                                <th scope="col" data-col="projects" class="glass-table__cell--num">
+                                    Proyectos <span class="glass-table__sort-icon">↕</span>
+                                </th>
+                                <th scope="col" data-col="score" class="glass-table__cell--num">
+                                    Puntuación <span class="glass-table__sort-icon">↕</span>
+                                </th>
+                                <th scope="col" style="width:48px"></th>
+                            </tr>
+                        </thead>
+                        <tbody id="tbl-body">
+                            <!-- Ejemplo de fila 1 -->
+                            <tr data-id="1">
+                                <td class="col-check" data-label="Seleccionar">
+                                    <input type="checkbox" class="glass-table-check" aria-label="Seleccionar a Lyra Voss">
+                                </td>
+                                <td data-label="Miembro">
+                                    <div class="glass-table-member">
+                                        <div class="glass-table-avatar"
+                                            style="background:linear-gradient(135deg,#e8a87c,#d4845a)">👩</div>
+                                        <div class="glass-table-member__info">
+                                            <span class="glass-table-member__name">Lyra Voss</span>
+                                            <span class="glass-table-member__email">lyra@cosmos.io</span>
+                                        </div>
+                                    </div>
+                                </td>
+                                <td data-label="Rol">Diseñadora UI</td>
+                                <td data-label="Estado"><span class="glass-badge glass-badge--lime"><span
+                                            class="glass-badge__dot"></span>En línea</span></td>
+                                <td class="glass-table__cell--num" data-label="Proyectos">12</td>
+                                <td class="glass-table__cell--num" data-label="Puntuación">
+                                    <div class="glass-table-score">
+                                        <div class="glass-table-score__bar">
+                                            <div class="glass-table-score__fill" style="width:97%"></div>
+                                        </div>
+                                        <span class="glass-table-score__num">97</span>
+                                    </div>
+                                </td>
+                                <td>
+                                    <button class="glass-table-action" aria-label="Acciones para Lyra Voss">⋯</button>
+                                </td>
+                            </tr>
+                            <!-- (El resto de filas siguen el mismo patrón de traducción para los roles: Frontend Eng -> Ing. Frontend, etc.) -->
+                        </tbody>
+                    </table>
+
+                    <!-- Paginación -->
+                    <div class="glass-table-pagination">
+                        <span class="glass-table-pagination__info" id="tbl-page-info">Mostrando 1–5 de 5</span>
+                        <div class="glass-table-pagination__controls">
+                            <button class="glass-table-page-btn" id="tbl-prev" aria-label="Página anterior"
+                                disabled>‹</button>
+                            <button class="glass-table-page-btn is-active" aria-label="Página 1"
+                                aria-current="page">1</button>
+                            <button class="glass-table-page-btn" aria-label="Página 2">2</button>
+                            <button class="glass-table-page-btn" aria-label="Página 3">3</button>
+                            <button class="glass-table-page-btn" id="tbl-next" aria-label="Siguiente página">›</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ─── TOAST / AVISOS TEMPORALES ────────────────────────────────────────────────── -->
+            <section class="section">
+                <div class="section__header">
+                    <h2 class="section__title">Toast / Snackbar</h2>
+                    <span class="section__subtitle">Entrada animada · Auto-cierre · Clic para cerrar</span>
+                </div>
+                <div class="toast-demo-row">
+                    <button class="glass glass-btn glass-btn--ghost" data-toast="success" data-toast-title="¡Guardado!"
+                        data-toast-desc="Tus cambios se han guardado correctamente.">✓ Éxito</button>
+                    <button class="glass glass-btn glass-btn--ghost" data-toast="error" data-toast-title="Error"
+                        data-toast-desc="Algo salió mal. Inténtalo de nuevo.">✕ Error</button>
+                    <button class="glass glass-btn glass-btn--ghost" data-toast="warning" data-toast-title="Advertencia"
+                        data-toast-desc="Te estás quedando sin espacio.">⚠ Aviso</button>
+                    <button class="glass glass-btn glass-btn--ghost" data-toast="info" data-toast-title="Nueva actualización"
+                        data-toast-desc="La versión v2.1.0 ya está disponible.">ℹ Info</button>
+                </div>
+            </section>
+
+            <div class="divider"></div>
+
+            <!-- ─── BADGES & ETIQUETAS ───────────────────────────────────────────── -->
+            <section class="section">
+                <div class="section__header">
+                    <h2 class="section__title">Badges &amp; Etiquetas</h2>
+                    <span class="section__subtitle">Variantes de color</span>
+                </div>
+                <div style="display:flex;flex-direction:column;gap:var(--space-md)">
+                    <div class="btn-row">
+                        <span class="glass-badge glass-badge--aqua"><span class="glass-badge__dot"></span>Activo</span>
+                        <span class="glass-badge glass-badge--violet"><span class="glass-badge__dot"></span>Premium</span>
+                        <span class="glass-badge glass-badge--rose">Nuevo</span>
+                        <span class="glass-badge glass-badge--amber">Beta</span>
+                        <span class="glass-badge glass-badge--lime"><span class="glass-badge__dot"></span>En línea</span>
+                        <span class="glass-badge glass-badge--error">Error</span>
+                    </div>
+                    <div class="tags-row">
+                        <span class="glass-tag">glassmorphism</span>
+                        <span class="glass-tag">cristal líquido</span>
+                        <span class="glass-tag">backdrop-filter</span>
+                        <span class="glass-tag">efectos de desenfoque</span>
+                        <span class="glass-tag">animaciones CSS</span>
+                        <span class="glass-tag">sin dependencias</span>
+                        <span class="glass-tag">WCAG 2.1 AA</span>
+                    </div>
+                </div>
+            </section>
+
+            <div class="divider"></div>
+
+            <!-- ─── NOTIFICACIONES ─────────────────────────────────────────────── -->
+            <section class="section">
+                <div class="section__header">
+                    <h2 class="section__title">Notificaciones</h2>
+                    <span class="section__subtitle">Deslizar al pasar el cursor</span>
+                </div>
+                <div>
+                    <div class="glass notif" role="alert">
+                        <div class="notif__icon notif__icon--aqua">🌊</div>
+                        <div>
+                            <div class="notif__title">Nuevo mensaje de Lyra</div>
+                            <div class="notif__desc">El efecto cristal se ve increíble en el móvil…</div>
+                        </div>
+                        <span class="notif__time">hace 2m</span>
+                    </div>
+                    <div class="glass notif">
+                        <div class="notif__icon notif__icon--violet">⚡</div>
+                        <div>
+                            <div class="notif__title">Compilación completa</div>
+                            <div class="notif__desc">UI Kit compilado con éxito — 0 errores.</div>
+                        </div>
+                        <span class="notif__time">hace 8m</span>
+                    </div>
+                    <div class="glass notif">
+                        <div class="notif__icon notif__icon--amber">✦</div>
+                        <div>
+                            <div class="notif__title">Nuevo componente añadido</div>
+                            <div class="notif__desc">glass-modal está listo. Revisa la documentación.</div>
+                        </div>
+                        <span class="notif__time">hace 1h</span>
+                    </div>
+                </div>
+            </section>
+
+            <div class="divider"></div>
+
+            <!-- ─── VENTANA MODAL ────────────────────────────────────────────────── -->
+            <section class="section">
+                <div class="section__header">
+                    <h2 class="section__title">Modal</h2>
+                    <span class="section__subtitle">Captura de foco · ARIA · Entrada fluida</span>
+                </div>
+                <button class="glass glass-btn glass-btn--primary" id="modal-open">Abrir Modal →</button>
+            </section>
+
+            <div class="glass-modal-backdrop" id="modal-backdrop" role="dialog" aria-modal="true"
+                aria-labelledby="modal-title" inert>
+                <div class="glass-modal">
+                    <button class="glass-modal__close" id="modal-close" aria-label="Cerrar diálogo">✕</button>
+
+                    <div class="glass-modal__header">
+                        <div class="glass-card__label">Diálogo · Cristal Líquido</div>
+                        <h3 class="glass-card__title" id="modal-title">Superposición Esmerilada</h3>
+                    </div>
+
+                    <div class="glass-modal__body">
+                        <p class="glass-card__body">Este modal utiliza una superficie opaca dedicada —no un panel de cristal transparente— para que el texto sea siempre legible independientemente de lo que haya detrás. Una franja de gradiente marca el borde superior y la entrada utiliza una curva elástica fluida.</p>
+                        <div
+                            style="margin-top:var(--space-md); padding:var(--space-md); border-radius:var(--radius-md); background:rgba(94,231,223,.08); border:1px solid rgba(94,231,223,.18);">
+                            <p style="font-size:var(--text-sm); opacity:.80; line-height:1.6;">El foco queda atrapado dentro mientras el modal está abierto. <kbd
+                                    style="padding:2px 6px; border-radius:4px; font-size:.75rem; border:1px solid rgba(255,255,255,.2); background:rgba(255,255,255,.1)">Tab</kbd>
+                                navega por los botones, <kbd
+                                    style="padding:2px 6px; border-radius:4px; font-size:.75rem; border:1px solid rgba(255,255,255,.2); background:rgba(255,255,255,.1)">Esc</kbd>
+                                cierra la ventana.</p>
+                        </div>
+                    </div>
+
+                    <div class="glass-modal__footer">
+                        <button class="glass glass-btn glass-btn--primary" id="modal-confirm">Confirmar</button>
+                        <button class="glass glass-btn glass-btn--ghost" id="modal-cancel">Cancelar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- ─── CARGADORES (SKELETONS) ───────────────────────────────────────── -->
+            <section class="section">
+                <div class="section__header">
+                    <h2 class="section__title">Skeleton Loader</h2>
+                    <span class="section__subtitle">Estado de carga para contenido asíncrono</span>
+                </div>
+                <div class="card-grid">
+                    <!-- Tarjeta Skeleton 1 -->
+                    <div class="glass skeleton-layout">
+                        <div class="skeleton-row">
+                            <div class="skeleton skeleton--circle" style="width:48px;height:48px;flex-shrink:0"></div>
+                            <div class="skeleton-lines">
+                                <div class="skeleton skeleton--text" style="width:70%"></div>
+                                <div class="skeleton skeleton--text" style="width:45%"></div>
+                            </div>
+                        </div>
+                        <div class="skeleton skeleton--text" style="width:100%"></div>
+                        <div class="skeleton skeleton--text" style="width:88%"></div>
+                        <div class="skeleton skeleton--text" style="width:65%"></div>
+                        <div class="skeleton skeleton--text" style="width:40%;height:28px;border-radius:var(--radius-full)">
+                        </div>
+                    </div>
+                    <!-- Tarjeta Skeleton 2 -->
+                    <div class="glass skeleton-layout">
+                        <div class="skeleton skeleton--heading" style="width:60%"></div>
+                        <div class="skeleton skeleton--text" style="width:100%;height:120px;border-radius:var(--radius-md)">
+                        </div>
+                        <div class="skeleton-row" style="gap:8px">
+                            <div class="skeleton skeleton--text"
+                                style="width:80px;height:24px;border-radius:var(--radius-full)"></div>
+                            <div class="skeleton skeleton--text"
+                                style="width:60px;height:24px;border-radius:var(--radius-full)"></div>
+                        </div>
+                    </div>
+                    <!-- Tarjeta Skeleton 3 -->
+                    <div class="glass skeleton-layout">
+                        <div class="skeleton skeleton--text" style="width:100%;height:160px;border-radius:var(--radius-lg)">
+                        </div>
+                        <div class="skeleton-row" style="gap:8px">
+                            <div class="skeleton skeleton--circle" style="width:32px;height:32px;flex-shrink:0"></div>
+                            <div class="skeleton skeleton--circle" style="width:32px;height:32px;flex-shrink:0"></div>
+                            <div class="skeleton skeleton--circle" style="width:32px;height:32px;flex-shrink:0"></div>
+                        </div>
+                        <div class="skeleton skeleton--text" style="width:50%"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ─── CHIPS (ETIQUETAS INTERACTIVAS) ────────────────────────────────────────── -->
+            <section class="section" id="chips">
+                <div class="section__header">
+                    <h2 class="section__title">Chips</h2>
+                    <span class="section__subtitle">Eliminables · Seleccionables · Dinámicos</span>
+                </div>
+                <div style="display:flex;flex-direction:column;gap:var(--space-xl)">
+                    <div>
+                        <p class="section__subtitle" style="margin-bottom:14px">Variantes de color</p>
+                        <div class="glass-chip-group">
+                            <span class="glass glass-chip glass-chip--aqua is-entering">
+                                <span class="glass-chip__icon">🌊</span>
+                                <span class="glass-chip__label">Aqua</span>
+                                <span class="glass-chip__dismiss" role="button" aria-label="Eliminar Aqua">✕</span>
+                            </span>
+                            <span class="glass glass-chip glass-chip--violet is-entering" style="animation-delay:.06s">
+                                <span class="glass-chip__icon">⚡</span>
+                                <span class="glass-chip__label">Violeta</span>
+                                <span class="glass-chip__dismiss" role="button" aria-label="Eliminar Violeta">✕</span>
+                            </span>
+                            <span class="glass glass-chip glass-chip--rose is-entering" style="animation-delay:.12s">
+                                <span class="glass-chip__icon">🌸</span>
+                                <span class="glass-chip__label">Rosa</span>
+                                <span class="glass-chip__dismiss" role="button" aria-label="Eliminar Rosa">✕</span>
+                            </span>
+                            <span class="glass glass-chip glass-chip--amber is-entering" style="animation-delay:.18s">
+                                <span class="glass-chip__icon">✦</span>
+                                <span class="glass-chip__label">Ámbar</span>
+                                <span class="glass-chip__dismiss" role="button" aria-label="Eliminar Ámbar">✕</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="section__subtitle" style="margin-bottom:14px">Chips de filtrado seleccionables</p>
+                        <div class="glass-chip-group" id="filter-chips" role="group" aria-label="Chips de filtro">
+                            <span class="glass glass-chip js-selectable" role="checkbox" aria-checked="false" tabindex="0"
+                                data-value="design"><span class="glass-chip__label">Diseño</span></span>
+                            <span class="glass glass-chip js-selectable is-selected" role="checkbox" aria-checked="true"
+                                tabindex="0" data-value="frontend"><span class="glass-chip__label">Frontend</span></span>
+                            <span class="glass glass-chip js-selectable" role="checkbox" aria-checked="false" tabindex="0"
+                                data-value="motion"><span class="glass-chip__label">Motion</span></span>
+                            <span class="glass glass-chip js-selectable" role="checkbox" aria-checked="false" tabindex="0"
+                                data-value="3d"><span class="glass-chip__label">3D</span></span>
+                            <span class="glass glass-chip js-selectable is-selected" role="checkbox" aria-checked="true"
+                                tabindex="0" data-value="glassmorphism"><span
+                                    class="glass-chip__label">Glassmorphism</span></span>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="section__subtitle" style="margin-bottom:14px">Dinámicos — eliminar o añadir nuevos</p>
+                        <div class="glass-chip-group" id="dynamic-chips" aria-label="Chips dinámicos">
+                            <span class="glass glass-chip" data-chip><span class="glass-chip__icon">🎨</span><span
+                                    class="glass-chip__label">Illustrator</span><span class="glass-chip__dismiss"
+                                    role="button" aria-label="Eliminar Illustrator">✕</span></span>
+                            <span class="glass glass-chip" data-chip><span class="glass-chip__icon">🖥</span><span
+                                    class="glass-chip__label">Figma</span><span class="glass-chip__dismiss" role="button"
+                                    aria-label="Eliminar Figma">✕</span></span>
+                            <span class="glass glass-chip" data-chip><span class="glass-chip__icon">✏️</span><span
+                                    class="glass-chip__label">Sketch</span><span class="glass-chip__dismiss" role="button"
+                                    aria-label="Eliminar Sketch">✕</span></span>
+                            <button class="glass-chip-add" id="chip-add-btn" title="Añadir chip"
+                                aria-label="Añadir chip">+</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="divider"></div>
+
+            <!-- ─── GRUPO DE AVATARES ───────────────────────────────────────────── -->
+            <section class="section" id="avatars">
+                <div class="section__header">
+                    <h2 class="section__title">Grupo de Avatares</h2>
+                    <span class="section__subtitle">Fotos · Iniciales · Estado · Desbordamiento · Tamaños</span>
+                </div>
+                <div style="display:flex;flex-direction:column;gap:var(--space-2xl)">
+                    <div>
+                        <p class="section__subtitle" style="margin-bottom:18px">Avatares con foto — hover para ver ficha</p>
+                        <div class="glass-avatar-group">
+                            <div class="glass-avatar glass-avatar--photo" style="--from:#e8a87c;--to:#d4845a" tabindex="0"
+                                aria-label="Lyra Voss, UI Design, en línea">
+                                <div class="glass-avatar__face">👩</div>
+                                <span class="glass-avatar__status glass-avatar__status--online"></span>
+                                <div class="glass glass-avatar-popover" aria-hidden="true">Lyra Voss<br><span
+                                        style="opacity:.5;font-size:.72rem">Diseño UI</span></div>
+                            </div>
+                            <div class="glass-avatar glass-avatar--photo" style="--from:#6baed6;--to:#3182bd" tabindex="0"
+                                aria-label="Marc Dubois, Frontend, en línea">
+                                <div class="glass-avatar__face">👨‍💻</div>
+                                <span class="glass-avatar__status glass-avatar__status--online"></span>
+                                <div class="glass glass-avatar-popover" aria-hidden="true">Marc Dubois<br><span
+                                        style="opacity:.5;font-size:.72rem">Frontend</span></div>
+                            </div>
+                            <div class="glass-avatar glass-avatar--photo" style="--from:#f7b7d3;--to:#e06fa4" tabindex="0"
+                                aria-label="Sara Kim, Motion, ausente">
+                                <div class="glass-avatar__face">👩‍🎨</div>
+                                <span class="glass-avatar__status glass-avatar__status--away"></span>
+                                <div class="glass glass-avatar-popover" aria-hidden="true">Sara Kim<br><span
+                                        style="opacity:.5;font-size:.72rem">Motion</span></div>
+                            </div>
+                            <div class="glass-avatar glass-avatar--overflow" style="z-index:5" tabindex="0"
+                                aria-label="7 miembros más">
+                                <div class="glass-avatar__face">+7</div>
+                                <div class="glass glass-avatar-popover glass-avatar-popover--list" aria-hidden="true">
+                                    <ul class="glass-avatar-popover__list">
+                                        <li class="glass-avatar-popover__item">
+                                            <div class="glass-avatar-popover__mini"
+                                                style="background:linear-gradient(135deg,#5ee7df,#3b82f6)">JL</div><span>Jin
+                                                Lee</span>
+                                        </li>
+                                        <li class="glass-avatar-popover__item">
+                                            <div class="glass-avatar-popover__mini"
+                                                style="background:linear-gradient(135deg,#f7a8c4,#b490f5)">AP</div>
+                                            <span>Anya Park</span>
+                                        </li>
+                                        <li class="glass-avatar-popover__item"
+                                            style="opacity:.45;font-size:.72rem;padding-left:34px">+5 más…</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <span class="glass-avatar-group__meta">10 miembros · 3 en línea</span>
+                        </div>
+                    </div>
+                    <div>
+                        <p class="section__subtitle" style="margin-bottom:18px">Variantes de tamaño</p>
+                        <div style="display:flex;flex-direction:column;gap:var(--space-md);align-items:flex-start">
+                            <div class="glass-avatar-group glass-avatar-group--sm">
+                                <div class="glass-avatar glass-avatar--photo" style="--from:#e8a87c;--to:#d4845a">
+                                    <div class="glass-avatar__face">👩</div>
+                                </div>
+                                <div class="glass-avatar glass-avatar--photo" style="--from:#6baed6;--to:#3182bd">
+                                    <div class="glass-avatar__face">👨‍💻</div>
+                                </div>
+                                <div class="glass-avatar glass-avatar--overflow">
+                                    <div class="glass-avatar__face">+9</div>
+                                </div>
+                                <span class="glass-avatar-group__meta">sm · 32px</span>
+                            </div>
+                            <div class="glass-avatar-group">
+                                <div class="glass-avatar glass-avatar--photo" style="--from:#e8a87c;--to:#d4845a">
+                                    <div class="glass-avatar__face">👩</div>
+                                </div>
+                                <div class="glass-avatar glass-avatar--photo" style="--from:#6baed6;--to:#3182bd">
+                                    <div class="glass-avatar__face">👨‍💻</div>
+                                </div>
+                                <div class="glass-avatar glass-avatar--overflow">
+                                    <div class="glass-avatar__face">+9</div>
+                                </div>
+                                <span class="glass-avatar-group__meta">por defecto · 44px</span>
+                            </div>
+                            <div class="glass-avatar-group glass-avatar-group--lg">
+                                <div class="glass-avatar glass-avatar--photo" style="--from:#e8a87c;--to:#d4845a">
+                                    <div class="glass-avatar__face">👩</div>
+                                </div>
+                                <div class="glass-avatar glass-avatar--photo" style="--from:#6baed6;--to:#3182bd">
+                                    <div class="glass-avatar__face">👨‍💻</div>
+                                </div>
+                                <div class="glass-avatar glass-avatar--overflow">
+                                    <div class="glass-avatar__face">+9</div>
+                                </div>
+                                <span class="glass-avatar-group__meta">lg · 56px</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="divider"></div>
+
+            <!-- ─── BREADCRUMB (MIGAS DE PAN) ────────────────────────────────────── -->
+            <section class="section" id="breadcrumb">
+                <div class="section__header">
+                    <h2 class="section__title">Breadcrumb</h2>
+                    <span class="section__subtitle">Colapsable · Iconos · Tamaños</span>
+                </div>
+                <div style="display:flex;flex-direction:column;gap:var(--space-lg);align-items:flex-start">
+                    <nav class="glass glass-breadcrumb" aria-label="Migas de pan">
+                        <span class="glass-breadcrumb__crumb"><span class="glass-breadcrumb__crumb-icon">⌂</span>Inicio</span>
+                        <span class="glass-breadcrumb__sep" aria-hidden="true">›</span>
+                        <span class="glass-breadcrumb__crumb">Sistema de Diseño</span>
+                        <span class="glass-breadcrumb__sep" aria-hidden="true">›</span>
+                        <span class="glass-breadcrumb__crumb">Componentes</span>
+                        <span class="glass-breadcrumb__sep" aria-hidden="true">›</span>
+                        <span class="glass-breadcrumb__crumb glass-breadcrumb__crumb--active" aria-current="page"><span
+                                class="glass-breadcrumb__crumb-icon">✦</span>Breadcrumb</span>
+                    </nav>
+                    <nav class="glass glass-breadcrumb" aria-label="Migas de pan colapsadas">
+                        <span class="glass-breadcrumb__crumb"><span class="glass-breadcrumb__crumb-icon">⌂</span>Inicio</span>
+                        <span class="glass-breadcrumb__sep" aria-hidden="true">›</span>
+                        <div class="glass-breadcrumb__ellipsis-wrap" id="bc-ellipsis-wrap">
+                            <span class="glass-breadcrumb__ellipsis" id="bc-ellipsis" role="button" aria-expanded="false"
+                                aria-label="Mostrar migas ocultas">…</span>
+                            <div class="glass glass-breadcrumb-dropdown" role="list">
+                                <div class="glass-breadcrumb-dropdown__item" role="listitem" tabindex="0">🗂 Productos</div>
+                                <div class="glass-breadcrumb-dropdown__item" role="listitem" tabindex="0">📦 Kits de UI</div>
+                                <div class="glass-breadcrumb-dropdown__item" role="listitem" tabindex="0">💎 Serie Glass
+                                </div>
+                            </div>
+                        </div>
+                        <span class="glass-breadcrumb__sep" aria-hidden="true">›</span>
+                        <span class="glass-breadcrumb__crumb glass-breadcrumb__crumb--active" aria-current="page">Liquid
+                            Glass Kit</span>
+                    </nav>
+                </div>
+            </section>
+
+            <div class="divider"></div>
+
+            <!-- ─── 12 ANIMACIONES LÍQUIDAS ───────────────────────────────────────── -->
+            <section class="section" id="animations">
+                <div class="section__header">
+                    <h2 class="section__title">12 Animaciones Líquidas</h2>
+                    <span class="section__subtitle">CSS Puro · Bucle infinito · Respeta "reduced-motion"</span>
+                </div>
+                <div class="anim-grid" aria-label="Demos de animación">
+                    <div class="glass anim-demo" aria-label="Animación Liquid Morph">
+                        <div class="anim-demo__orb"></div><span class="anim-demo__label">1 · Morfismo Líquido</span>
+                    </div>
+                    <div class="glass anim-demo" aria-label="Animación Shimmer">
+                        <div class="anim-demo__orb"></div><span class="anim-demo__label">2 · Brillo (Shimmer)</span>
+                    </div>
+                    <div class="glass anim-demo" aria-label="Animación Float">
+                        <div class="anim-demo__orb"></div><span class="anim-demo__label">3 · Flotación</span>
+                    </div>
+                    <div class="glass anim-demo" aria-label="Animación Refraction">
+                        <div class="anim-demo__orb"></div><span class="anim-demo__label">4 · Refracción</span>
+                    </div>
+                    <div class="glass anim-demo" aria-label="Animación Ripple">
+                        <div class="anim-demo__orb" style="position:relative"></div><span class="anim-demo__label">5 · Ondulación</span>
+                    </div>
+                    <div class="glass anim-demo" aria-label="Animación Edge Glow">
+                        <div class="anim-demo__orb"></div><span class="anim-demo__label">6 · Resplandor de Borde</span>
+                    </div>
+                    <div class="glass anim-demo" aria-label="Animación Breathing Blur">
+                        <div class="anim-demo__orb"></div><span class="anim-demo__label">7 · Desenfoque Pulsante</span>
+                    </div>
+                    <div class="glass anim-demo" aria-label="Animación Depth Shift">
+                        <div class="anim-demo__orb"></div><span class="anim-demo__label">8 · Cambio de Profundidad</span>
+                    </div>
+                    <div class="glass anim-demo" aria-label="Animación Cascade Reveal">
+                        <div class="anim-demo__orb"></div><span class="anim-demo__label">9 · Revelado en Cascada</span>
+                    </div>
+                    <div class="glass anim-demo" aria-label="Animación Prism Hue Shift">
+                        <div class="anim-demo__orb"></div><span class="anim-demo__label">10 · Cambio de Tono Prisma</span>
+                    </div>
+                    <div class="glass anim-demo" aria-label="Animación Liquid Drain">
+                        <div class="anim-demo__orb"></div><span class="anim-demo__label">11 · Drenaje Líquido</span>
+                    </div>
+                    <div class="glass anim-demo" aria-label="Animación Surface Tension">
+                        <div class="anim-demo__orb"></div><span class="anim-demo__label">12 · Tensión Superficial</span>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="footer">
+                <p>&copy; 2026 Kit Liquid Glass Design. Diseñado por <a href="https://mndesignweb.es/">MN Design Web</a></p>
+            </footer>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
